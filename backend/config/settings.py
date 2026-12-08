@@ -26,7 +26,7 @@ SECRET_KEY = 'django-insecure-qpu8pm#=)zgbq!f6bq)r5)aqg^nxhtm!y5&+0f9@r&t4jymy0!
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['vaultdeck-api.onrender.com', 'localhost', '127.0.0.1']
 
 
 # Application definition
