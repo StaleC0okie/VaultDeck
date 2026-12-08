@@ -140,7 +140,7 @@ SIMPLE_JWT = {
 
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
-    'https://vault-deck.vercel.app',
+    'https://vault-deck-phi.vercel.app',
 ] + [o for o in os.environ.get('CORS_ORIGINS', '').split(',') if o]
 
 CSRF_TRUSTED_ORIGINS = [
