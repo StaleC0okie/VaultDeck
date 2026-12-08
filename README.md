@@ -32,7 +32,7 @@ Aplicación web full-stack para la gestión y creación de mazos de **Magic: The
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/tu-usuario/vaultdeck.git](https://github.com/tu-usuario/vaultdeck.git)
+git clone https://github.com/StaleC0okie/VaultDeck
 cd vaultdeck
 ```
 ### 2. Configurar el Backend (Django)
